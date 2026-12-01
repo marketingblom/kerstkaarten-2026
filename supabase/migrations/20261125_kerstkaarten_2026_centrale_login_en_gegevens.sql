@@ -1,4 +1,4 @@
--- Toegepast op project Database V1 (vvvsvgtmslsjegbxppjf) op 25 november 2026.
+-- Toegepast op project Database V1 (niet-gekoppeld) op 25 november 2026.
 -- Toegang volgt de centrale accounts (gebruikerslijst van de Collectiekeuze / startpagina).
 -- De tabel kerstkaarten_2026.gebruikers uit de eerste migratie wordt niet meer gebruikt.
 create or replace function kerstkaarten_2026.mag()

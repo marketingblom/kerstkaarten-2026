@@ -1,5 +1,5 @@
 -- Kerstkaarten 2026: aanpassingen en toegevoegde kaarten uit de pagina blominterieurs/kerstkaarten-2026.
--- Toegepast op project Database V1 (vvvsvgtmslsjegbxppjf) op 25 november 2026.
+-- Toegepast op project Database V1 (niet-gekoppeld) op 25 november 2026.
 -- Alles staat in een eigen schema; de pagina leest en schrijft alleen via de twee functies in public.
 
 create schema if not exists kerstkaarten_2026;
